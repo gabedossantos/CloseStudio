@@ -1,0 +1,6 @@
+bank_idx,gl_idx,match_type,confidence,amount,date,bank_desc,gl_desc,reason
+0,0,deterministic,1.0,-2500.0,2024-09-15,ACH DEBIT VENDOR PAYMENT,Vendor Payment - Office Equipment,Exact amount and date match
+1,1,deterministic,1.0,8750.5,2024-09-16,ACH CREDIT CUSTOMER PAYMENT,Sales Invoice #4521,Exact amount and date match
+2,2,deterministic,1.0,-1200.0,2024-09-18,ACH DEBIT RENT PAYMENT,Rent Expense - September,Exact amount and date match
+3,3,deterministic,1.0,-450.75,2024-09-20,ACH DEBIT OFFICE SUPPLIES,Office Supplies Purchase,Exact amount and date match
+4,4,deterministic,1.0,5600.25,2024-09-22,ACH CREDIT SALES REVENUE,Customer Revenue - Sales,Exact amount and date match

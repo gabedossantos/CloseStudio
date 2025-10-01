@@ -1,0 +1,96 @@
+type,amount,date,description,reference,reason,action_required,journal_entry
+bank_unmatched,-2301.12,2024-09-01,PAYROLL DISBURSEMENT,TXN948749,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,7708.67,2024-09-01,WIRE TRANSFER IN,TXN832052,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,-1461.57,2024-09-01,CARD PAYMENT,TXN900581,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-554.45,2024-09-04,WIRE TRANSFER OUT,TXN476417,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,6235.4,2024-09-04,ACH CREDIT CUSTOMER PAYMENT,TXN865179,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,-711.65,2024-09-04,UTILITY PAYMENT,TXN182627,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-4164.08,2024-09-05,RENT PAYMENT,TXN705397,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-440.82,2024-09-06,CARD PAYMENT,TXN910620,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-490.98,2024-09-07,CARD PAYMENT,TXN205907,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-2321.71,2024-09-08,RENT PAYMENT,TXN270555,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-1126.58,2024-09-09,PAYROLL DISBURSEMENT,TXN835911,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,6656.34,2024-09-09,REFUND RECEIVED,TXN765822,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-3672.72,2024-09-09,CHECK #1234,TXN584714,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-4948.66,2024-09-11,CARD PAYMENT,TXN817870,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-3864.74,2024-09-11,ACH DEBIT VENDOR PAYMENT,TXN340174,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,8147.94,2024-09-11,INTEREST EARNED,TXN380746,Interest income/expense timing difference,Review interest calculation and cut-off procedures,
+bank_unmatched,-4574.37,2024-09-12,RENT PAYMENT,TXN322955,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-2038.6,2024-09-12,SUPPLIER PAYMENT,TXN249811,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-1308.47,2024-09-12,PAYROLL DISBURSEMENT,TXN883300,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-4499.33,2024-09-13,UTILITY PAYMENT,TXN479580,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-4987.93,2024-09-13,SUPPLIER PAYMENT,TXN195325,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,8680.48,2024-09-15,WIRE TRANSFER IN,TXN757924,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,-3434.36,2024-09-15,WIRE TRANSFER OUT,TXN503457,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,-4980.99,2024-09-16,PAYROLL DISBURSEMENT,TXN680099,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,609.07,2024-09-16,ACH CREDIT CUSTOMER PAYMENT,TXN814825,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,7633.34,2024-09-20,DEPOSIT,TXN216970,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,-874.97,2024-09-21,ACH DEBIT VENDOR PAYMENT,TXN857168,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,3002.2,2024-09-22,REFUND RECEIVED,TXN898975,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-4571.88,2024-09-22,PAYROLL DISBURSEMENT,TXN982554,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-3083.95,2024-09-23,CHECK #1234,TXN492077,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,5624.1,2024-09-23,REFUND RECEIVED,TXN100599,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-2494.17,2024-09-25,WIRE TRANSFER OUT,TXN480612,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,8400.82,2024-09-25,DEPOSIT,TXN351083,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,-4402.25,2024-09-26,WIRE TRANSFER OUT,TXN189814,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,8252.22,2024-09-27,REFUND RECEIVED,TXN903035,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+bank_unmatched,-3332.78,2024-09-27,CHECK #1234,TXN377932,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-3072.31,2024-09-27,CARD PAYMENT,TXN665492,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,7053.74,2024-09-28,DEPOSIT,TXN518373,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,6673.84,2024-09-28,INTEREST EARNED,TXN642717,Interest income/expense timing difference,Review interest calculation and cut-off procedures,
+bank_unmatched,-1314.74,2024-09-28,WIRE TRANSFER OUT,TXN454508,Internal transfer or reclassification,Verify transfer posting and account classification,
+bank_unmatched,-2814.22,2024-09-29,CARD PAYMENT,TXN107540,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-3192.4,2024-09-29,CARD PAYMENT,TXN170674,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,8666.54,2024-09-29,ACH CREDIT CUSTOMER PAYMENT,TXN639131,Bank deposit not yet recorded in GL,Create journal entry to record the deposit,
+bank_unmatched,-3377.99,2024-09-30,CARD PAYMENT,TXN665427,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+bank_unmatched,-4684.02,2024-09-30,SUPPLIER PAYMENT,TXN354801,Payment cleared in bank but not recorded in GL,Update GL to reflect cleared payment,
+gl_unmatched,-4056.74,2024-09-26,Vendor Payment - Operating Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4119
+gl_unmatched,3179.65,2024-09-04,Journal Entry - Accounts Receivable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6804
+gl_unmatched,-2388.42,2024-09-14,Vendor Payment - Cost of Goods Sold,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE1887
+gl_unmatched,-8787.75,2024-09-22,Journal Entry - Accounts Receivable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6559
+gl_unmatched,-5026.87,2024-09-26,Journal Entry - Accounts Receivable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4116
+gl_unmatched,-786.89,2024-09-18,Vendor Payment - Operating Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4006
+gl_unmatched,-1324.05,2024-09-09,Vendor Payment - Operating Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2235
+gl_unmatched,-579.75,2024-09-15,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE9856
+gl_unmatched,9379.93,2024-09-27,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4872
+gl_unmatched,-2479.64,2024-09-06,Vendor Payment - Cost of Goods Sold,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4502
+gl_unmatched,-4521.97,2024-09-28,Vendor Payment - Cost of Goods Sold,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE3697
+gl_unmatched,9706.18,2024-09-13,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5345
+gl_unmatched,-1497.72,2024-09-30,Vendor Payment - Operating Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE8973
+gl_unmatched,-4065.84,2024-09-05,Journal Entry - Accounts Payable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE1958
+gl_unmatched,-398.69,2024-09-19,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6138
+gl_unmatched,1683.55,2024-09-02,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE9238
+gl_unmatched,-871.42,2024-09-30,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE9320
+gl_unmatched,-8629.57,2024-09-03,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2113
+gl_unmatched,-1924.49,2024-09-22,Journal Entry - Accounts Payable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5033
+gl_unmatched,-294.73,2024-09-19,Vendor Payment - Utilities,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2343
+gl_unmatched,-2869.61,2024-09-14,Vendor Payment - Utilities,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6183
+gl_unmatched,-5914.82,2024-09-30,Journal Entry - Accrued Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6147
+gl_unmatched,-2084.28,2024-09-08,Journal Entry - Accrued Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5915
+gl_unmatched,14006.26,2024-09-15,Sales Invoice #2188,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE1152
+gl_unmatched,-4992.43,2024-09-15,Vendor Payment - Utilities,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2638
+gl_unmatched,-1144.46,2024-09-03,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5345
+gl_unmatched,13332.1,2024-09-05,Sales Invoice #5002,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE7054
+gl_unmatched,-1236.31,2024-09-10,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE9900
+gl_unmatched,2233.56,2024-09-23,Journal Entry - Accrued Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE9666
+gl_unmatched,-1566.96,2024-09-01,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2697
+gl_unmatched,-4710.68,2024-09-29,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2753
+gl_unmatched,-861.69,2024-09-24,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5616
+gl_unmatched,4352.24,2024-09-20,Journal Entry - Accounts Payable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4335
+gl_unmatched,108.18,2024-09-22,Journal Entry - Accrued Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5114
+gl_unmatched,-8154.03,2024-09-29,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE7939
+gl_unmatched,-9118.26,2024-09-27,Journal Entry - Accrued Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6464
+gl_unmatched,2742.27,2024-09-25,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5291
+gl_unmatched,-2803.23,2024-09-06,Vendor Payment - Operating Expenses,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE8007
+gl_unmatched,-7762.52,2024-09-18,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE3442
+gl_unmatched,6691.9,2024-09-18,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE3426
+gl_unmatched,-9163.42,2024-09-14,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6974
+gl_unmatched,7978.49,2024-09-29,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4441
+gl_unmatched,3338.67,2024-09-22,Journal Entry - Accounts Payable,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6794
+gl_unmatched,-4432.26,2024-09-25,Vendor Payment - Rent Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE7658
+gl_unmatched,8515.28,2024-09-20,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4878
+gl_unmatched,9524.12,2024-09-28,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE3900
+gl_unmatched,-221.45,2024-09-29,Vendor Payment - Cost of Goods Sold,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE6442
+gl_unmatched,-4030.95,2024-09-26,Vendor Payment - Cost of Goods Sold,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE5065
+gl_unmatched,5747.49,2024-09-09,Journal Entry - Inventory,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE2771
+gl_unmatched,7171.87,2024-09-13,Journal Entry - Cash - Operating Account,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4644

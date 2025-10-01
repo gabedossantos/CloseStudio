@@ -1,0 +1,51 @@
+Date,Account,Account_Name,Description,Debit,Credit,Journal_Entry
+2024-09-26,6000,Operating Expenses,Vendor Payment - Operating Expenses,0.0,4056.74,JE4119
+2024-09-04,1200,Accounts Receivable,Journal Entry - Accounts Receivable,3179.65,0.0,JE6804
+2024-09-14,5000,Cost of Goods Sold,Vendor Payment - Cost of Goods Sold,0.0,2388.42,JE1887
+2024-09-22,1200,Accounts Receivable,Journal Entry - Accounts Receivable,0.0,8787.75,JE6559
+2024-09-26,1200,Accounts Receivable,Journal Entry - Accounts Receivable,0.0,5026.87,JE4116
+2024-09-18,6000,Operating Expenses,Vendor Payment - Operating Expenses,0.0,786.89,JE4006
+2024-09-09,6000,Operating Expenses,Vendor Payment - Operating Expenses,0.0,1324.05,JE2235
+2024-09-15,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,579.75,JE9856
+2024-09-27,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,9379.93,0.0,JE4872
+2024-09-06,5000,Cost of Goods Sold,Vendor Payment - Cost of Goods Sold,0.0,2479.64,JE4502
+2024-09-28,5000,Cost of Goods Sold,Vendor Payment - Cost of Goods Sold,0.0,4521.97,JE3697
+2024-09-13,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,9706.18,0.0,JE5345
+2024-09-30,6000,Operating Expenses,Vendor Payment - Operating Expenses,0.0,1497.72,JE8973
+2024-09-05,2001,Accounts Payable,Journal Entry - Accounts Payable,0.0,4065.84,JE1958
+2024-09-19,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,398.69,JE6138
+2024-09-02,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,1683.55,0.0,JE9238
+2024-09-30,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,871.42,JE9320
+2024-09-03,1500,Inventory,Journal Entry - Inventory,0.0,8629.57,JE2113
+2024-09-22,2001,Accounts Payable,Journal Entry - Accounts Payable,0.0,1924.49,JE5033
+2024-09-19,6200,Utilities,Vendor Payment - Utilities,0.0,294.73,JE2343
+2024-09-14,6200,Utilities,Vendor Payment - Utilities,0.0,2869.61,JE6183
+2024-09-30,2100,Accrued Expenses,Journal Entry - Accrued Expenses,0.0,5914.82,JE6147
+2024-09-08,2100,Accrued Expenses,Journal Entry - Accrued Expenses,0.0,2084.28,JE5915
+2024-09-15,4000,Revenue,Sales Invoice #2188,14006.26,0.0,JE1152
+2024-09-15,6200,Utilities,Vendor Payment - Utilities,0.0,4992.43,JE2638
+2024-09-03,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,1144.46,JE5345
+2024-09-05,4000,Revenue,Sales Invoice #5002,13332.1,0.0,JE7054
+2024-09-10,1500,Inventory,Journal Entry - Inventory,0.0,1236.31,JE9900
+2024-09-23,2100,Accrued Expenses,Journal Entry - Accrued Expenses,2233.56,0.0,JE9666
+2024-09-01,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,1566.96,JE2697
+2024-09-29,1500,Inventory,Journal Entry - Inventory,0.0,4710.68,JE2753
+2024-09-24,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,861.69,JE5616
+2024-09-20,2001,Accounts Payable,Journal Entry - Accounts Payable,4352.24,0.0,JE4335
+2024-09-22,2100,Accrued Expenses,Journal Entry - Accrued Expenses,108.18,0.0,JE5114
+2024-09-29,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,0.0,8154.03,JE7939
+2024-09-27,2100,Accrued Expenses,Journal Entry - Accrued Expenses,0.0,9118.26,JE6464
+2024-09-25,1500,Inventory,Journal Entry - Inventory,2742.27,0.0,JE5291
+2024-09-06,6000,Operating Expenses,Vendor Payment - Operating Expenses,0.0,2803.23,JE8007
+2024-09-18,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,0.0,7762.52,JE3442
+2024-09-18,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,6691.9,0.0,JE3426
+2024-09-14,1500,Inventory,Journal Entry - Inventory,0.0,9163.42,JE6974
+2024-09-29,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,7978.49,0.0,JE4441
+2024-09-22,2001,Accounts Payable,Journal Entry - Accounts Payable,3338.67,0.0,JE6794
+2024-09-25,6100,Rent Expense,Vendor Payment - Rent Expense,0.0,4432.26,JE7658
+2024-09-20,1500,Inventory,Journal Entry - Inventory,8515.28,0.0,JE4878
+2024-09-28,1500,Inventory,Journal Entry - Inventory,9524.12,0.0,JE3900
+2024-09-29,5000,Cost of Goods Sold,Vendor Payment - Cost of Goods Sold,0.0,221.45,JE6442
+2024-09-26,5000,Cost of Goods Sold,Vendor Payment - Cost of Goods Sold,0.0,4030.95,JE5065
+2024-09-09,1500,Inventory,Journal Entry - Inventory,5747.49,0.0,JE2771
+2024-09-13,1001,Cash - Operating Account,Journal Entry - Cash - Operating Account,7171.87,0.0,JE4644

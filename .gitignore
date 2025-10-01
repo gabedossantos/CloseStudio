@@ -1,0 +1,34 @@
+# Node
+node_modules/
+dist/
+.env
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac
+.DS_Store
+
+# Python
+*.pyc
+__pycache__/
+
+# VSCode
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Misc
+.idea/
+*.sublime-workspace
+*.sublime-project

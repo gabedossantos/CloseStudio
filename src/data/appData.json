@@ -1,0 +1,63 @@
+{
+  "reconciliation_results": {
+    "deterministic_matches": 5,
+  "fuzzy_matches": 0,
+  "exception_count": 6,
+    "match_rate": 62.5,
+    "total_transactions": 8,
+    "matches": [
+      {"amount": -2500.0, "date": "2024-09-15", "bank_desc": "ACH DEBIT VENDOR PAYMENT", "gl_desc": "Vendor Payment - Office Equipment", "confidence": 100},
+      {"amount": 8750.5, "date": "2024-09-16", "bank_desc": "ACH CREDIT CUSTOMER PAYMENT", "gl_desc": "Sales Invoice #4521", "confidence": 100},
+      {"amount": -1200.0, "date": "2024-09-18", "bank_desc": "ACH DEBIT RENT PAYMENT", "gl_desc": "Rent Expense - September", "confidence": 100},
+      {"amount": -450.75, "date": "2024-09-20", "bank_desc": "ACH DEBIT OFFICE SUPPLIES", "gl_desc": "Office Supplies Purchase", "confidence": 100},
+      {"amount": 5600.25, "date": "2024-09-22", "bank_desc": "ACH CREDIT SALES REVENUE", "gl_desc": "Customer Revenue - Sales", "confidence": 100}
+    ],
+    "exceptions": [
+      {"type": "bank_unmatched", "amount": -25.0, "date": "2024-09-10", "description": "BANK FEE SERVICE CHARGE", "reason": "Bank fee not recorded in GL", "action": "Record bank fee in GL with appropriate expense account"},
+      {"type": "bank_unmatched", "amount": 12.5, "date": "2024-09-14", "description": "INTEREST EARNED", "reason": "Interest income/expense timing difference", "action": "Review interest calculation and cut-off procedures"},
+      {"type": "bank_unmatched", "amount": -200.0, "date": "2024-09-25", "description": "ATM WITHDRAWAL", "reason": "Unidentified difference - requires investigation", "action": "Conduct detailed investigation and document findings"},
+      {"type": "gl_unmatched", "amount": -350.0, "date": "2024-09-12", "description": "Accrual - Utilities Expense", "reason": "Accrual entry without corresponding cash transaction", "action": "Confirm accrual appropriateness and timing"},
+      {"type": "gl_unmatched", "amount": 1500.0, "date": "2024-09-28", "description": "Inventory Adjustment", "reason": "Journal adjustment or correction entry", "action": "Verify if corresponding bank transaction is expected"},
+      {"type": "gl_unmatched", "amount": -800.0, "date": "2024-09-30", "description": "Depreciation Expense", "reason": "Unidentified difference - requires investigation", "action": "Conduct detailed investigation and document findings"}
+    ]
+  },
+  "close_checklist": [
+    {"phase": "Pre-Close", "task": "Review and resolve prior period adjustments", "owner": "Senior Accountant", "hours": 2.0, "day": -3, "priority": "High", "automation": "Manual", "status": "Not Started"},
+    {"phase": "Pre-Close", "task": "Prepare recurring journal entries", "owner": "Staff Accountant", "hours": 1.5, "day": -2, "priority": "Medium", "automation": "Automated", "status": "Not Started"},
+    {"phase": "Pre-Close", "task": "Update fixed asset register", "owner": "Fixed Assets Specialist", "hours": 1.0, "day": -2, "priority": "Medium", "automation": "Semi-Automated", "status": "Not Started"},
+    {"phase": "Day 1", "task": "Bank reconciliation - Operating accounts", "owner": "Cash Management", "hours": 3.0, "day": 1, "priority": "Critical", "automation": "Automated", "status": "Complete"},
+    {"phase": "Day 1", "task": "Accounts receivable aging and bad debt review", "owner": "AR Specialist", "hours": 2.5, "day": 1, "priority": "High", "automation": "Semi-Automated", "status": "In Progress"},
+    {"phase": "Day 1", "task": "Accounts payable cut-off and accruals", "owner": "AP Specialist", "hours": 2.0, "day": 1, "priority": "High", "automation": "Semi-Automated", "status": "Complete"},
+    {"phase": "Day 1", "task": "Revenue recognition review", "owner": "Revenue Accountant", "hours": 3.5, "day": 1, "priority": "Critical", "automation": "Semi-Automated", "status": "In Progress"},
+    {"phase": "Day 2", "task": "Inventory valuation and cycle count reconciliation", "owner": "Inventory Accountant", "hours": 4.0, "day": 2, "priority": "High", "automation": "Semi-Automated", "status": "Not Started"},
+    {"phase": "Day 2", "task": "Payroll accruals and benefit calculations", "owner": "Payroll Specialist", "hours": 2.0, "day": 2, "priority": "High", "automation": "Automated", "status": "Not Started"},
+    {"phase": "Day 2", "task": "Expense accruals and prepaid reconciliation", "owner": "General Accountant", "hours": 2.5, "day": 2, "priority": "Medium", "automation": "Semi-Automated", "status": "Not Started"},
+    {"phase": "Day 3", "task": "Journal entry posting and approval", "owner": "Controller", "hours": 2.0, "day": 3, "priority": "Critical", "automation": "Semi-Automated", "status": "Not Started"},
+    {"phase": "Day 3", "task": "Trial balance preparation and review", "owner": "Senior Accountant", "hours": 1.5, "day": 3, "priority": "Critical", "automation": "Automated", "status": "Not Started"}
+  ],
+  "cash_forecast": [
+    {"week": 1, "period": "Oct 07-13", "opening_cash": 125000, "closing_cash": 108800, "net_flow": -16200, "status": "safe"},
+    {"week": 2, "period": "Oct 14-20", "opening_cash": 108800, "closing_cash": 96950, "net_flow": -11850, "status": "safe"},
+    {"week": 3, "period": "Oct 21-27", "opening_cash": 96950, "closing_cash": 121430, "net_flow": 24480, "status": "safe"},
+    {"week": 4, "period": "Oct 28-Nov 03", "opening_cash": 121430, "closing_cash": 82350, "net_flow": -39080, "status": "safe"},
+    {"week": 5, "period": "Nov 04-10", "opening_cash": 82350, "closing_cash": 73400, "net_flow": -8950, "status": "safe"},
+    {"week": 6, "period": "Nov 11-17", "opening_cash": 73400, "closing_cash": 55960, "net_flow": -17440, "status": "safe"},
+    {"week": 7, "period": "Nov 18-24", "opening_cash": 55960, "closing_cash": 20170, "net_flow": -35790, "status": "warning"},
+    {"week": 8, "period": "Nov 25-Dec 01", "opening_cash": 20170, "closing_cash": 13360, "net_flow": -6810, "status": "critical"},
+    {"week": 9, "period": "Dec 02-08", "opening_cash": 13360, "closing_cash": 9790, "net_flow": -3570, "status": "critical"},
+    {"week": 10, "period": "Dec 09-15", "opening_cash": 9790, "closing_cash": 11870, "net_flow": 2080, "status": "critical"},
+    {"week": 11, "period": "Dec 16-22", "opening_cash": 11870, "closing_cash": -20570, "net_flow": -32440, "status": "critical"},
+    {"week": 12, "period": "Dec 23-29", "opening_cash": -20570, "closing_cash": -44220, "net_flow": -23650, "status": "critical"},
+    {"week": 13, "period": "Dec 30-Jan 05", "opening_cash": -44220, "closing_cash": -77220, "net_flow": -33000, "status": "critical"}
+  ],
+  "kpis": {
+    "match_rate": 62.5,
+    "close_progress": 25,
+    "current_cash": 125000,
+    "liquidity_warnings": 7,
+    "automated_tasks": 8,
+    "manual_tasks": 2,
+    "days_to_close": 3,
+    "exceptions_pending": 6
+  }
+}

@@ -1,0 +1,11 @@
+GL_Account,Category,Subcategory,Financial_Statement
+1001,Cash,Operating,Balance Sheet
+1200,Receivables,Trade,Balance Sheet
+1500,Inventory,Finished Goods,Balance Sheet
+2001,Payables,Trade,Balance Sheet
+2100,Accruals,Operating,Balance Sheet
+4000,Revenue,Sales,Income Statement
+5000,COGS,Direct Costs,Income Statement
+6000,OpEx,General,Income Statement
+6100,OpEx,Facilities,Income Statement
+6200,OpEx,Utilities,Income Statement

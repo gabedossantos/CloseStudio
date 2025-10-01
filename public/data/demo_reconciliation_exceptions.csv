@@ -1,0 +1,7 @@
+type,amount,date,description,reference,reason,action_required,journal_entry
+bank_unmatched,-25.0,2024-09-10,BANK FEE SERVICE CHARGE,TXN356787,Bank fee not recorded in GL,Record bank fee in GL with appropriate expense account,
+bank_unmatched,12.5,2024-09-14,INTEREST EARNED,TXN334053,Interest income/expense timing difference,Review interest calculation and cut-off procedures,
+bank_unmatched,-200.0,2024-09-25,ATM WITHDRAWAL,TXN246316,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,
+gl_unmatched,-350.0,2024-09-12,Accrual - Utilities Expense,,Accrual entry without corresponding cash transaction,Confirm accrual appropriateness and timing,JE1488
+gl_unmatched,1500.0,2024-09-28,Inventory Adjustment,,Journal adjustment or correction entry,Verify if corresponding bank transaction is expected,JE2535
+gl_unmatched,-800.0,2024-09-30,Depreciation Expense,,Unidentified difference - requires investigation,Conduct detailed investigation and document findings,JE4582

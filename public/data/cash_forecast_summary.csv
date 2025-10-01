@@ -1,0 +1,2 @@
+Forecast_Period,Opening_Cash,Ending_Cash,Total_Inflows,Total_Outflows,Net_Change,Minimum_Balance,Maximum_Balance,Weeks_Below_Threshold,Average_Weekly_Burn,Cash_Runway_Weeks
+2024-10-07 to 2024-12-30,125000.0,-77220.0,706780,-909000,-202220,-77220.0,121430.0,7,-69923.07692307692,1.7876787678767878
